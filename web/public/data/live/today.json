@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:29:35Z",
+ "generated": "2026-12-29T04:19:00Z",
  "anchor": "2026-01-01",
  "agents": {
   "frozen": {
@@ -9,36 +9,35 @@
    "calls": [
     {
      "ticker": "SPY",
-     "as_of": "2026-12-24",
-     "close": 740.23,
-     "day_return": 0.00788,
-     "allocation": 0.1776,
-     "previous": 0.1781,
+     "as_of": "2026-12-28",
+     "close": 738.58,
+     "day_return": -0.00223,
+     "allocation": 0.1772,
+     "previous": 0.1776,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0106
+       "effect": 0.0107
       },
       {
        "input": "sma_10",
-       "effect": -0.0105
-      },
-      {
-       "input": "volatility",
-       "effect": 0.009
+       "effect": -0.0103
       },
       {
        "input": "atr_norm",
-       "effect": 0.0083
+       "effect": 0.0094
+      },
+      {
+       "input": "volatility",
+       "effect": 0.0087
       },
       {
        "input": "day_cos",
-       "effect": -0.0083
+       "effect": -0.0086
       }
      ],
-     "baseline": 0.169,
+     "baseline": 0.1609,
      "spark": [
-      0.2239,
       0.2064,
       0.2139,
       0.2141,
@@ -67,41 +66,41 @@
       0.1547,
       0.1805,
       0.1781,
-      0.1776
+      0.1776,
+      0.1772
      ]
     },
     {
      "ticker": "QQQ",
-     "as_of": "2026-12-24",
-     "close": 680.84,
-     "day_return": 0.00529,
-     "allocation": 0.1295,
-     "previous": 0.1209,
+     "as_of": "2026-12-28",
+     "close": 678.67,
+     "day_return": -0.00319,
+     "allocation": 0.1317,
+     "previous": 0.1295,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0211
+       "effect": 0.0162
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0104
+       "effect": 0.0154
       },
       {
        "input": "sma_10",
-       "effect": -0.0085
+       "effect": -0.0091
       },
       {
        "input": "day_cos",
-       "effect": -0.0066
+       "effect": -0.0069
       },
       {
        "input": "vix_norm",
        "effect": 0.0058
       }
      ],
-     "baseline": 0.1177,
+     "baseline": 0.1154,
      "spark": [
-      0.2082,
       0.1772,
       0.183,
       0.2347,
@@ -130,41 +129,41 @@
       0.1214,
       0.1215,
       0.1209,
-      0.1295
+      0.1295,
+      0.1317
      ]
     },
     {
      "ticker": "DIA",
-     "as_of": "2026-12-24",
-     "close": 504.53,
-     "day_return": 0.00872,
-     "allocation": 0.2099,
-     "previous": 0.2284,
+     "as_of": "2026-12-28",
+     "close": 504.08,
+     "day_return": -0.00089,
+     "allocation": 0.1999,
+     "previous": 0.2099,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0197
+       "effect": 0.0166
       },
       {
        "input": "sma_10",
-       "effect": -0.0143
+       "effect": -0.014
       },
       {
        "input": "volatility",
-       "effect": 0.0142
+       "effect": 0.0127
       },
       {
        "input": "day_cos",
-       "effect": -0.0107
+       "effect": -0.0102
       },
       {
        "input": "vix_norm",
-       "effect": 0.0098
+       "effect": 0.0097
       }
      ],
-     "baseline": 0.2068,
+     "baseline": 0.1898,
      "spark": [
-      0.2183,
       0.2197,
       0.2281,
       0.2348,
@@ -193,41 +192,41 @@
       0.2045,
       0.226,
       0.2284,
-      0.2099
+      0.2099,
+      0.1999
      ]
     },
     {
      "ticker": "IWM",
-     "as_of": "2026-12-24",
-     "close": 268.07,
-     "day_return": 0.00487,
-     "allocation": 0.2158,
-     "previous": 0.2321,
+     "as_of": "2026-12-28",
+     "close": 267.21,
+     "day_return": -0.00321,
+     "allocation": 0.2134,
+     "previous": 0.2158,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0169
-      },
-      {
-       "input": "volatility",
-       "effect": 0.0142
+       "effect": 0.0275
       },
       {
        "input": "sma_10",
-       "effect": -0.0127
+       "effect": -0.014
+      },
+      {
+       "input": "volatility",
+       "effect": 0.0134
       },
       {
        "input": "vix_norm",
-       "effect": 0.0121
+       "effect": 0.012
       },
       {
        "input": "day_cos",
        "effect": -0.0119
       }
      ],
-     "baseline": 0.2111,
+     "baseline": 0.1974,
      "spark": [
-      0.1955,
       0.1894,
       0.2206,
       0.2538,
@@ -256,41 +255,41 @@
       0.1869,
       0.207,
       0.2321,
-      0.2158
+      0.2158,
+      0.2134
      ]
     },
     {
      "ticker": "XLK",
-     "as_of": "2026-12-24",
-     "close": 167.56,
-     "day_return": 0.0045,
-     "allocation": 0.0761,
-     "previous": 0.0621,
+     "as_of": "2026-12-28",
+     "close": 167.34,
+     "day_return": -0.00131,
+     "allocation": 0.0824,
+     "previous": 0.0761,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0254
+       "effect": 0.0214
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0109
+       "effect": 0.0165
       },
       {
        "input": "sma_10",
-       "effect": -0.006
+       "effect": -0.0059
       },
       {
        "input": "episode_return",
-       "effect": -0.005
+       "effect": -0.0052
       },
       {
        "input": "volatility",
        "effect": -0.0047
       }
      ],
-     "baseline": 0.0605,
+     "baseline": 0.0627,
      "spark": [
-      0.1765,
       0.1502,
       0.1611,
       0.2007,
@@ -319,41 +318,41 @@
       0.0765,
       0.0714,
       0.0621,
-      0.0761
+      0.0761,
+      0.0824
      ]
     },
     {
      "ticker": "XLF",
-     "as_of": "2026-12-24",
-     "close": 56.1,
-     "day_return": 0.01045,
-     "allocation": 0.2114,
-     "previous": 0.2312,
+     "as_of": "2026-12-28",
+     "close": 55.98,
+     "day_return": -0.00214,
+     "allocation": 0.2083,
+     "previous": 0.2114,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0181
+       "effect": 0.0214
       },
       {
        "input": "sma_10",
-       "effect": -0.015
+       "effect": -0.0148
       },
       {
        "input": "volatility",
-       "effect": 0.0149
+       "effect": 0.0135
       },
       {
        "input": "day_cos",
-       "effect": -0.0101
+       "effect": -0.0096
       },
       {
        "input": "vix_norm",
-       "effect": 0.0098
+       "effect": 0.0094
       }
      ],
-     "baseline": 0.2069,
+     "baseline": 0.191,
      "spark": [
-      0.1881,
       0.1861,
       0.204,
       0.1931,
@@ -382,41 +381,41 @@
       0.2381,
       0.2412,
       0.2312,
-      0.2114
+      0.2114,
+      0.2083
      ]
     },
     {
      "ticker": "XLE",
-     "as_of": "2026-12-24",
-     "close": 62.08,
-     "day_return": 0.00877,
-     "allocation": 0.1674,
-     "previous": 0.182,
+     "as_of": "2026-12-28",
+     "close": 62.3,
+     "day_return": 0.00354,
+     "allocation": 0.1726,
+     "previous": 0.1674,
      "drivers": [
       {
-       "input": "rate_norm",
-       "effect": 0.0136
+       "input": "volume_ratio",
+       "effect": 0.0182
       },
       {
        "input": "sma_10",
-       "effect": -0.0119
+       "effect": -0.0115
       },
       {
-       "input": "volume_ratio",
-       "effect": 0.0099
+       "input": "rate_norm",
+       "effect": 0.0096
       },
       {
        "input": "vix_norm",
-       "effect": 0.0091
+       "effect": 0.0086
       },
       {
-       "input": "episode_return",
-       "effect": -0.008
+       "input": "day_cos",
+       "effect": -0.0078
       }
      ],
-     "baseline": 0.1635,
+     "baseline": 0.1551,
      "spark": [
-      0.3518,
       0.2017,
       0.1799,
       0.1635,
@@ -445,41 +444,41 @@
       0.1873,
       0.1999,
       0.182,
-      0.1674
+      0.1674,
+      0.1726
      ]
     },
     {
      "ticker": "XLV",
-     "as_of": "2026-12-24",
-     "close": 181.48,
-     "day_return": 0.00957,
-     "allocation": 0.2238,
-     "previous": 0.2308,
+     "as_of": "2026-12-28",
+     "close": 181.35,
+     "day_return": -0.00072,
+     "allocation": 0.2278,
+     "previous": 0.2238,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0171
+       "effect": 0.0247
       },
       {
        "input": "volatility",
-       "effect": 0.0154
+       "effect": 0.0143
       },
       {
        "input": "vix_norm",
-       "effect": 0.0108
+       "effect": 0.0109
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0106
+       "effect": -0.0108
       },
       {
-       "input": "day_cos",
-       "effect": -0.0083
+       "input": "sma_10",
+       "effect": -0.009
       }
      ],
-     "baseline": 0.2151,
+     "baseline": 0.2037,
      "spark": [
-      0.1501,
       0.1555,
       0.1739,
       0.1722,
@@ -508,20 +507,25 @@
       0.2081,
       0.2369,
       0.2308,
-      0.2238
+      0.2238,
+      0.2278
      ]
     },
     {
      "ticker": "AAPL",
-     "as_of": "2026-12-24",
-     "close": 345.67,
-     "day_return": 0.00946,
-     "allocation": 0.2032,
-     "previous": 0.2067,
+     "as_of": "2026-12-28",
+     "close": 343.76,
+     "day_return": -0.00553,
+     "allocation": 0.2069,
+     "previous": 0.2032,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0186
+       "effect": 0.024
+      },
+      {
+       "input": "sma_10",
+       "effect": -0.0107
       },
       {
        "input": "vix_norm",
@@ -529,20 +533,15 @@
       },
       {
        "input": "volatility",
-       "effect": 0.0097
-      },
-      {
-       "input": "sma_10",
-       "effect": -0.0092
+       "effect": 0.0089
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0092
+       "effect": -0.0087
       }
      ],
-     "baseline": 0.1944,
+     "baseline": 0.1861,
      "spark": [
-      0.162,
       0.1459,
       0.1508,
       0.1397,
@@ -571,41 +570,41 @@
       0.1371,
       0.2109,
       0.2067,
-      0.2032
+      0.2032,
+      0.2069
      ]
     },
     {
      "ticker": "MSFT",
-     "as_of": "2026-12-24",
-     "close": 466.63,
-     "day_return": 0.01395,
-     "allocation": 0.1611,
-     "previous": 0.165,
+     "as_of": "2026-12-28",
+     "close": 463.73,
+     "day_return": -0.00621,
+     "allocation": 0.1645,
+     "previous": 0.1611,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0235
+       "effect": 0.0258
       },
       {
        "input": "rate_norm",
-       "effect": 0.0225
-      },
-      {
-       "input": "sma_10",
-       "effect": -0.0116
+       "effect": 0.0182
       },
       {
        "input": "vix_norm",
-       "effect": 0.0108
+       "effect": 0.0113
+      },
+      {
+       "input": "sma_10",
+       "effect": -0.0107
       },
       {
        "input": "volatility",
-       "effect": -0.008
+       "effect": -0.0071
       }
      ],
-     "baseline": 0.1403,
+     "baseline": 0.1366,
      "spark": [
-      0.1419,
       0.15,
       0.1477,
       0.1542,
@@ -634,41 +633,41 @@
       0.1754,
       0.1808,
       0.165,
-      0.1611
+      0.1611,
+      0.1645
      ]
     },
     {
      "ticker": "NVDA",
-     "as_of": "2026-12-24",
-     "close": 141.83,
-     "day_return": 0.00724,
-     "allocation": 0.2354,
-     "previous": 0.543,
+     "as_of": "2026-12-28",
+     "close": 141.85,
+     "day_return": 0.00014,
+     "allocation": 0.2196,
+     "previous": 0.2354,
      "drivers": [
       {
-       "input": "log_return",
-       "effect": -0.1853
-      },
-      {
        "input": "drawdown",
-       "effect": 0.1592
-      },
-      {
-       "input": "sma_10",
-       "effect": -0.1299
+       "effect": 0.0927
       },
       {
        "input": "volatility",
-       "effect": -0.109
+       "effect": -0.0811
+      },
+      {
+       "input": "sma_10",
+       "effect": -0.0766
+      },
+      {
+       "input": "volume_ratio",
+       "effect": 0.0444
       },
       {
        "input": "hw_proximity",
-       "effect": 0.0425
+       "effect": 0.0369
       }
      ],
-     "baseline": 0.3767,
+     "baseline": 0.1938,
      "spark": [
-      0.9514,
       0.9792,
       0.9899,
       0.9945,
@@ -697,41 +696,41 @@
       0.3976,
       0.2512,
       0.543,
-      0.2354
+      0.2354,
+      0.2196
      ]
     },
     {
      "ticker": "AMZN",
-     "as_of": "2026-12-24",
-     "close": 274.21,
-     "day_return": 0.00355,
-     "allocation": 0.0917,
-     "previous": 0.0963,
+     "as_of": "2026-12-28",
+     "close": 274.04,
+     "day_return": -0.00062,
+     "allocation": 0.095,
+     "previous": 0.0917,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0242
+       "effect": 0.0235
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0084
-      },
-      {
-       "input": "sma_10",
-       "effect": -0.0074
+       "effect": 0.009
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0061
+       "effect": -0.007
+      },
+      {
+       "input": "sma_10",
+       "effect": -0.0066
       },
       {
        "input": "episode_return",
        "effect": -0.005
       }
      ],
-     "baseline": 0.0813,
+     "baseline": 0.0794,
      "spark": [
-      0.0523,
       0.0542,
       0.0549,
       0.0687,
@@ -760,41 +759,41 @@
       0.084,
       0.1052,
       0.0963,
-      0.0917
+      0.0917,
+      0.095
      ]
     },
     {
      "ticker": "GOOGL",
-     "as_of": "2026-12-24",
-     "close": 292.91,
-     "day_return": 0.01206,
-     "allocation": 0.1042,
-     "previous": 0.1105,
+     "as_of": "2026-12-28",
+     "close": 290.16,
+     "day_return": -0.00939,
+     "allocation": 0.1103,
+     "previous": 0.1042,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0219
-      },
-      {
-       "input": "sma_10",
-       "effect": -0.0129
+       "effect": 0.0198
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0121
+       "effect": 0.0143
       },
       {
-       "input": "volatility",
-       "effect": -0.0096
+       "input": "sma_10",
+       "effect": -0.0114
       },
       {
        "input": "hw_proximity",
-       "effect": 0.0093
+       "effect": 0.0086
+      },
+      {
+       "input": "volatility",
+       "effect": -0.0082
       }
      ],
-     "baseline": 0.0953,
+     "baseline": 0.0938,
      "spark": [
-      0.6211,
       0.3478,
       0.2894,
       0.4431,
@@ -823,20 +822,21 @@
       0.1286,
       0.1278,
       0.1105,
-      0.1042
+      0.1042,
+      0.1103
      ]
     },
     {
      "ticker": "META",
-     "as_of": "2026-12-24",
-     "close": 736.89,
-     "day_return": 0.00913,
-     "allocation": 0.0434,
-     "previous": 0.0481,
+     "as_of": "2026-12-28",
+     "close": 729.11,
+     "day_return": -0.01056,
+     "allocation": 0.0469,
+     "previous": 0.0434,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0114
+       "effect": 0.0093
       },
       {
        "input": "episode_return",
@@ -844,20 +844,19 @@
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0033
-      },
-      {
-       "input": "atr_norm",
-       "effect": -0.003
+       "effect": -0.0035
       },
       {
        "input": "sma_10",
-       "effect": -0.0029
+       "effect": -0.003
+      },
+      {
+       "input": "volume_ratio",
+       "effect": 0.0025
       }
      ],
-     "baseline": 0.0462,
+     "baseline": 0.0464,
      "spark": [
-      0.1296,
       0.147,
       0.1459,
       0.1461,
@@ -886,41 +885,41 @@
       0.0431,
       0.0485,
       0.0481,
-      0.0434
+      0.0434,
+      0.0469
      ]
     },
     {
      "ticker": "TSLA",
-     "as_of": "2026-12-24",
-     "close": 393.52,
-     "day_return": -0.00127,
-     "allocation": 0.0312,
-     "previous": 0.0349,
+     "as_of": "2026-12-28",
+     "close": 385.83,
+     "day_return": -0.01954,
+     "allocation": 0.0301,
+     "previous": 0.0312,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0091
-      },
-      {
-       "input": "volatility",
-       "effect": -0.0062
-      },
-      {
-       "input": "atr_norm",
-       "effect": -0.0044
+       "effect": 0.0071
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0043
+       "effect": 0.0062
+      },
+      {
+       "input": "volatility",
+       "effect": -0.006
+      },
+      {
+       "input": "atr_norm",
+       "effect": -0.0035
       },
       {
        "input": "episode_return",
-       "effect": -0.0035
+       "effect": -0.0033
       }
      ],
-     "baseline": 0.0364,
+     "baseline": 0.0324,
      "spark": [
-      0.07,
       0.0549,
       0.0474,
       0.0528,
@@ -949,41 +948,41 @@
       0.0417,
       0.0357,
       0.0349,
-      0.0312
+      0.0312,
+      0.0301
      ]
     },
     {
      "ticker": "JPM",
-     "as_of": "2026-12-24",
-     "close": 311.5,
-     "day_return": 0.00812,
-     "allocation": 0.2487,
-     "previous": 0.2909,
+     "as_of": "2026-12-28",
+     "close": 311.42,
+     "day_return": -0.00026,
+     "allocation": 0.2382,
+     "previous": 0.2487,
      "drivers": [
       {
+       "input": "volume_ratio",
+       "effect": 0.0384
+      },
+      {
        "input": "sma_10",
-       "effect": -0.0301
+       "effect": -0.028
       },
       {
        "input": "vix_norm",
-       "effect": 0.02
+       "effect": 0.0179
       },
       {
-       "input": "volatility",
-       "effect": 0.0143
+       "input": "rate_norm",
+       "effect": -0.0148
       },
       {
        "input": "day_cos",
-       "effect": -0.0127
-      },
-      {
-       "input": "volume_ratio",
-       "effect": 0.0124
+       "effect": -0.0111
       }
      ],
-     "baseline": 0.2424,
+     "baseline": 0.2163,
      "spark": [
-      0.1798,
       0.1757,
       0.1865,
       0.1868,
@@ -1012,7 +1011,8 @@
       0.4248,
       0.3881,
       0.2909,
-      0.2487
+      0.2487,
+      0.2382
      ]
     }
    ]
@@ -1024,36 +1024,35 @@
    "calls": [
     {
      "ticker": "SPY",
-     "as_of": "2026-12-24",
-     "close": 740.23,
-     "day_return": 0.00788,
-     "allocation": 0.0969,
-     "previous": 0.0812,
+     "as_of": "2026-12-28",
+     "close": 738.58,
+     "day_return": -0.00223,
+     "allocation": 0.1217,
+     "previous": 0.0969,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0159
+       "effect": 0.0211
       },
       {
        "input": "atr_norm",
-       "effect": 0.0126
+       "effect": 0.0141
+      },
+      {
+       "input": "hw_proximity",
+       "effect": -0.0127
       },
       {
        "input": "volatility",
-       "effect": 0.0108
+       "effect": 0.0117
       },
       {
-       "input": "rate_norm",
-       "effect": 0.0107
-      },
-      {
-       "input": "day_sin",
-       "effect": -0.0095
+       "input": "vix_norm",
+       "effect": 0.0106
       }
      ],
-     "baseline": 0.0741,
+     "baseline": 0.0735,
      "spark": [
-      0.1448,
       0.1491,
       0.1835,
       0.2281,
@@ -1082,41 +1081,41 @@
       0.0718,
       0.0889,
       0.0812,
-      0.0969
+      0.0969,
+      0.1217
      ]
     },
     {
      "ticker": "QQQ",
-     "as_of": "2026-12-24",
-     "close": 680.84,
-     "day_return": 0.00529,
-     "allocation": 0.0489,
-     "previous": 0.0296,
+     "as_of": "2026-12-28",
+     "close": 678.67,
+     "day_return": -0.00319,
+     "allocation": 0.0635,
+     "previous": 0.0489,
      "drivers": [
       {
-       "input": "rate_norm",
-       "effect": 0.0071
-      },
-      {
        "input": "volume_ratio",
-       "effect": 0.0061
-      },
-      {
-       "input": "sma_10",
-       "effect": 0.005
+       "effect": 0.012
       },
       {
        "input": "vix_norm",
-       "effect": 0.0036
+       "effect": 0.0054
+      },
+      {
+       "input": "rate_norm",
+       "effect": 0.0046
+      },
+      {
+       "input": "sma_10",
+       "effect": 0.0046
       },
       {
        "input": "episode_return",
-       "effect": -0.0035
+       "effect": -0.0045
       }
      ],
-     "baseline": 0.03,
+     "baseline": 0.0334,
      "spark": [
-      0.0641,
       0.0539,
       0.0578,
       0.0865,
@@ -1145,41 +1144,41 @@
       0.0359,
       0.0346,
       0.0296,
-      0.0489
+      0.0489,
+      0.0635
      ]
     },
     {
      "ticker": "DIA",
-     "as_of": "2026-12-24",
-     "close": 504.53,
-     "day_return": 0.00872,
-     "allocation": 0.2023,
-     "previous": 0.205,
+     "as_of": "2026-12-28",
+     "close": 504.08,
+     "day_return": -0.00089,
+     "allocation": 0.2388,
+     "previous": 0.2023,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0401
+       "effect": 0.0435
       },
       {
        "input": "volatility",
-       "effect": 0.0306
-      },
-      {
-       "input": "atr_norm",
        "effect": 0.029
       },
       {
-       "input": "day_cos",
-       "effect": -0.024
+       "input": "atr_norm",
+       "effect": 0.0286
       },
       {
-       "input": "day_sin",
-       "effect": -0.0214
+       "input": "day_cos",
+       "effect": -0.0217
+      },
+      {
+       "input": "vix_norm",
+       "effect": 0.0214
       }
      ],
-     "baseline": 0.1771,
+     "baseline": 0.1676,
      "spark": [
-      0.1764,
       0.2093,
       0.2419,
       0.2819,
@@ -1208,41 +1207,41 @@
       0.1718,
       0.2137,
       0.205,
-      0.2023
+      0.2023,
+      0.2388
      ]
     },
     {
      "ticker": "IWM",
-     "as_of": "2026-12-24",
-     "close": 268.07,
-     "day_return": 0.00487,
-     "allocation": 0.185,
-     "previous": 0.1991,
+     "as_of": "2026-12-28",
+     "close": 267.21,
+     "day_return": -0.00321,
+     "allocation": 0.2389,
+     "previous": 0.185,
      "drivers": [
       {
+       "input": "volume_ratio",
+       "effect": 0.0545
+      },
+      {
        "input": "volatility",
-       "effect": 0.0304
+       "effect": 0.0308
       },
       {
        "input": "day_cos",
-       "effect": -0.0276
-      },
-      {
-       "input": "volume_ratio",
-       "effect": 0.0263
+       "effect": -0.0271
       },
       {
        "input": "atr_norm",
-       "effect": 0.0251
+       "effect": 0.0253
       },
       {
-       "input": "day_sin",
-       "effect": -0.0214
+       "input": "rate_norm",
+       "effect": -0.025
       }
      ],
-     "baseline": 0.1698,
+     "baseline": 0.158,
      "spark": [
-      0.1404,
       0.1539,
       0.2097,
       0.2677,
@@ -1271,41 +1270,41 @@
       0.1374,
       0.1762,
       0.1991,
-      0.185
+      0.185,
+      0.2389
      ]
     },
     {
      "ticker": "XLK",
-     "as_of": "2026-12-24",
-     "close": 167.56,
-     "day_return": 0.0045,
-     "allocation": 0.0284,
-     "previous": 0.0161,
+     "as_of": "2026-12-28",
+     "close": 167.34,
+     "day_return": -0.00131,
+     "allocation": 0.0334,
+     "previous": 0.0284,
      "drivers": [
       {
-       "input": "rate_norm",
-       "effect": 0.0058
-      },
-      {
        "input": "volume_ratio",
-       "effect": 0.0046
+       "effect": 0.0079
       },
       {
-       "input": "sma_10",
-       "effect": 0.0037
+       "input": "rate_norm",
+       "effect": 0.0053
       },
       {
        "input": "episode_return",
-       "effect": -0.0024
+       "effect": -0.003
       },
       {
-       "input": "log_return",
-       "effect": 0.0023
+       "input": "sma_10",
+       "effect": 0.003
+      },
+      {
+       "input": "volatility",
+       "effect": -0.0027
       }
      ],
-     "baseline": 0.0193,
+     "baseline": 0.0195,
      "spark": [
-      0.0299,
       0.0251,
       0.0271,
       0.0381,
@@ -1334,41 +1333,41 @@
       0.0303,
       0.0259,
       0.0161,
-      0.0284
+      0.0284,
+      0.0334
      ]
     },
     {
      "ticker": "XLF",
-     "as_of": "2026-12-24",
-     "close": 56.1,
-     "day_return": 0.01045,
-     "allocation": 0.1678,
-     "previous": 0.1708,
+     "as_of": "2026-12-28",
+     "close": 55.98,
+     "day_return": -0.00214,
+     "allocation": 0.2113,
+     "previous": 0.1678,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0342
+       "effect": 0.0522
       },
       {
        "input": "volatility",
-       "effect": 0.0281
+       "effect": 0.0264
       },
       {
        "input": "atr_norm",
-       "effect": 0.0236
-      },
-      {
-       "input": "day_cos",
-       "effect": -0.0203
+       "effect": 0.0235
       },
       {
        "input": "day_sin",
-       "effect": -0.0182
+       "effect": 0.0181
+      },
+      {
+       "input": "day_cos",
+       "effect": -0.0178
       }
      ],
-     "baseline": 0.1439,
+     "baseline": 0.1356,
      "spark": [
-      0.1086,
       0.1285,
       0.1389,
       0.1404,
@@ -1397,41 +1396,41 @@
       0.1887,
       0.201,
       0.1708,
-      0.1678
+      0.1678,
+      0.2113
      ]
     },
     {
      "ticker": "XLE",
-     "as_of": "2026-12-24",
-     "close": 62.08,
-     "day_return": 0.00877,
-     "allocation": 0.0615,
-     "previous": 0.0626,
+     "as_of": "2026-12-28",
+     "close": 62.3,
+     "day_return": 0.00354,
+     "allocation": 0.0871,
+     "previous": 0.0615,
      "drivers": [
       {
-       "input": "rate_norm",
-       "effect": 0.0118
+       "input": "volume_ratio",
+       "effect": 0.0217
       },
       {
-       "input": "volume_ratio",
-       "effect": 0.0092
+       "input": "rate_norm",
+       "effect": 0.0093
+      },
+      {
+       "input": "vix_norm",
+       "effect": 0.0079
+      },
+      {
+       "input": "hw_proximity",
+       "effect": -0.0075
       },
       {
        "input": "atr_norm",
-       "effect": 0.0059
-      },
-      {
-       "input": "day_cos",
-       "effect": -0.0059
-      },
-      {
-       "input": "day_sin",
-       "effect": -0.0058
+       "effect": 0.0066
       }
      ],
-     "baseline": 0.051,
+     "baseline": 0.0464,
      "spark": [
-      0.0893,
       0.0805,
       0.0879,
       0.0808,
@@ -1460,41 +1459,41 @@
       0.0783,
       0.0812,
       0.0626,
-      0.0615
+      0.0615,
+      0.0871
      ]
     },
     {
      "ticker": "XLV",
-     "as_of": "2026-12-24",
-     "close": 181.48,
-     "day_return": 0.00957,
-     "allocation": 0.1578,
-     "previous": 0.1686,
+     "as_of": "2026-12-28",
+     "close": 181.35,
+     "day_return": -0.00072,
+     "allocation": 0.2006,
+     "previous": 0.1578,
      "drivers": [
       {
-       "input": "volatility",
-       "effect": 0.0327
+       "input": "volume_ratio",
+       "effect": 0.0491
       },
       {
-       "input": "volume_ratio",
-       "effect": 0.0266
+       "input": "volatility",
+       "effect": 0.0316
       },
       {
        "input": "atr_norm",
-       "effect": 0.0228
+       "effect": 0.0236
       },
       {
        "input": "day_cos",
-       "effect": -0.0221
+       "effect": -0.0205
       },
       {
-       "input": "day_sin",
-       "effect": -0.0183
+       "input": "hw_proximity",
+       "effect": -0.0195
       }
      ],
-     "baseline": 0.1366,
+     "baseline": 0.1254,
      "spark": [
-      0.0871,
       0.106,
       0.1347,
       0.1271,
@@ -1523,41 +1522,41 @@
       0.19,
       0.217,
       0.1686,
-      0.1578
+      0.1578,
+      0.2006
      ]
     },
     {
      "ticker": "AAPL",
-     "as_of": "2026-12-24",
-     "close": 345.67,
-     "day_return": 0.00946,
-     "allocation": 0.0972,
-     "previous": 0.0957,
+     "as_of": "2026-12-28",
+     "close": 343.76,
+     "day_return": -0.00553,
+     "allocation": 0.1298,
+     "previous": 0.0972,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0217
-      },
-      {
-       "input": "volatility",
-       "effect": 0.0134
-      },
-      {
-       "input": "day_cos",
-       "effect": -0.0127
+       "effect": 0.0352
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0113
+       "effect": -0.0165
       },
       {
-       "input": "day_sin",
-       "effect": -0.011
+       "input": "volatility",
+       "effect": 0.0135
+      },
+      {
+       "input": "vix_norm",
+       "effect": 0.0123
+      },
+      {
+       "input": "day_cos",
+       "effect": -0.0119
       }
      ],
-     "baseline": 0.0823,
+     "baseline": 0.0775,
      "spark": [
-      0.068,
       0.0674,
       0.075,
       0.0656,
@@ -1586,41 +1585,41 @@
       0.0716,
       0.1146,
       0.0957,
-      0.0972
+      0.0972,
+      0.1298
      ]
     },
     {
      "ticker": "MSFT",
-     "as_of": "2026-12-24",
-     "close": 466.63,
-     "day_return": 0.01395,
-     "allocation": 0.029,
-     "previous": 0.0286,
+     "as_of": "2026-12-28",
+     "close": 463.73,
+     "day_return": -0.00621,
+     "allocation": 0.0413,
+     "previous": 0.029,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0094
+       "effect": 0.013
+      },
+      {
+       "input": "sma_10",
+       "effect": 0.0053
+      },
+      {
+       "input": "vix_norm",
+       "effect": 0.0033
       },
       {
        "input": "rate_norm",
-       "effect": 0.0044
-      },
-      {
-       "input": "atr_norm",
-       "effect": -0.003
+       "effect": 0.003
       },
       {
        "input": "volatility",
-       "effect": -0.0026
-      },
-      {
-       "input": "day_sin",
-       "effect": -0.0026
+       "effect": -0.0029
       }
      ],
-     "baseline": 0.0291,
+     "baseline": 0.0256,
      "spark": [
-      0.0266,
       0.0324,
       0.0354,
       0.041,
@@ -1649,41 +1648,41 @@
       0.0299,
       0.0375,
       0.0286,
-      0.029
+      0.029,
+      0.0413
      ]
     },
     {
      "ticker": "NVDA",
-     "as_of": "2026-12-24",
-     "close": 141.83,
-     "day_return": 0.00724,
-     "allocation": 0.0438,
-     "previous": 0.0215,
+     "as_of": "2026-12-28",
+     "close": 141.85,
+     "day_return": 0.00014,
+     "allocation": 0.04,
+     "previous": 0.0438,
      "drivers": [
       {
        "input": "atr_norm",
-       "effect": -0.0187
-      },
-      {
-       "input": "log_return",
-       "effect": 0.0151
+       "effect": -0.0159
       },
       {
        "input": "sma_10",
-       "effect": 0.0127
+       "effect": 0.0104
+      },
+      {
+       "input": "volume_ratio",
+       "effect": 0.0093
       },
       {
        "input": "volatility",
-       "effect": -0.0075
+       "effect": -0.0093
       },
       {
        "input": "episode_return",
-       "effect": -0.0063
+       "effect": -0.0072
       }
      ],
-     "baseline": 0.0419,
+     "baseline": 0.0449,
      "spark": [
-      0.0693,
       0.0692,
       0.0811,
       0.1824,
@@ -1712,41 +1711,41 @@
       0.0445,
       0.0328,
       0.0215,
-      0.0438
+      0.0438,
+      0.04
      ]
     },
     {
      "ticker": "AMZN",
-     "as_of": "2026-12-24",
-     "close": 274.21,
-     "day_return": 0.00355,
-     "allocation": 0.0399,
-     "previous": 0.0341,
+     "as_of": "2026-12-28",
+     "close": 274.04,
+     "day_return": -0.00062,
+     "allocation": 0.0569,
+     "previous": 0.0399,
      "drivers": [
       {
-       "input": "hw_proximity",
-       "effect": -0.006
-      },
-      {
-       "input": "rate_norm",
-       "effect": 0.0055
-      },
-      {
        "input": "volume_ratio",
-       "effect": 0.0054
+       "effect": 0.0093
+      },
+      {
+       "input": "hw_proximity",
+       "effect": -0.0084
       },
       {
        "input": "sma_10",
-       "effect": 0.0047
+       "effect": 0.0055
       },
       {
        "input": "sma_30",
-       "effect": 0.004
+       "effect": 0.0053
+      },
+      {
+       "input": "vix_norm",
+       "effect": 0.0047
       }
      ],
-     "baseline": 0.0243,
+     "baseline": 0.027,
      "spark": [
-      0.0172,
       0.0228,
       0.0238,
       0.0327,
@@ -1775,41 +1774,41 @@
       0.0203,
       0.0343,
       0.0341,
-      0.0399
+      0.0399,
+      0.0569
      ]
     },
     {
      "ticker": "GOOGL",
-     "as_of": "2026-12-24",
-     "close": 292.91,
-     "day_return": 0.01206,
-     "allocation": 0.1414,
-     "previous": 0.1228,
+     "as_of": "2026-12-28",
+     "close": 290.16,
+     "day_return": -0.00939,
+     "allocation": 0.2085,
+     "previous": 0.1414,
      "drivers": [
       {
        "input": "volume_ratio",
-       "effect": 0.0264
+       "effect": 0.0405
       },
       {
        "input": "hw_proximity",
-       "effect": 0.0247
+       "effect": 0.0231
       },
       {
        "input": "volatility",
-       "effect": -0.0183
+       "effect": -0.0179
       },
       {
-       "input": "day_sin",
-       "effect": -0.0102
+       "input": "sma_10",
+       "effect": 0.0161
       },
       {
        "input": "vix_norm",
-       "effect": 0.0091
+       "effect": 0.0122
       }
      ],
-     "baseline": 0.1294,
+     "baseline": 0.1401,
      "spark": [
-      0.1009,
       0.0836,
       0.0663,
       0.0861,
@@ -1838,41 +1837,41 @@
       0.1027,
       0.1312,
       0.1228,
-      0.1414
+      0.1414,
+      0.2085
      ]
     },
     {
      "ticker": "META",
-     "as_of": "2026-12-24",
-     "close": 736.89,
-     "day_return": 0.00913,
-     "allocation": 0.0649,
-     "previous": 0.0593,
+     "as_of": "2026-12-28",
+     "close": 729.11,
+     "day_return": -0.01056,
+     "allocation": 0.0883,
+     "previous": 0.0649,
      "drivers": [
       {
        "input": "sma_30",
-       "effect": 0.0158
+       "effect": 0.0175
       },
       {
        "input": "macd",
-       "effect": 0.0112
+       "effect": 0.014
       },
       {
        "input": "volume_ratio",
-       "effect": 0.0086
+       "effect": 0.0132
       },
       {
        "input": "hw_proximity",
-       "effect": -0.0082
+       "effect": -0.0104
       },
       {
-       "input": "atr_norm",
-       "effect": -0.0075
+       "input": "rsi",
+       "effect": 0.0074
       }
      ],
-     "baseline": 0.0557,
+     "baseline": 0.0613,
      "spark": [
-      0.0172,
       0.0218,
       0.0327,
       0.0255,
@@ -1901,41 +1900,41 @@
       0.0325,
       0.047,
       0.0593,
-      0.0649
+      0.0649,
+      0.0883
      ]
     },
     {
      "ticker": "TSLA",
-     "as_of": "2026-12-24",
-     "close": 393.52,
-     "day_return": -0.00127,
-     "allocation": 0.0094,
-     "previous": 0.0089,
+     "as_of": "2026-12-28",
+     "close": 385.83,
+     "day_return": -0.01954,
+     "allocation": 0.0093,
+     "previous": 0.0094,
      "drivers": [
       {
        "input": "rate_norm",
-       "effect": 0.0028
-      },
-      {
-       "input": "sma_10",
-       "effect": 0.0025
+       "effect": 0.0026
       },
       {
        "input": "atr_norm",
-       "effect": -0.0021
+       "effect": -0.0019
+      },
+      {
+       "input": "sma_10",
+       "effect": 0.0018
       },
       {
        "input": "volatility",
-       "effect": -0.0014
+       "effect": -0.0016
       },
       {
        "input": "volume_ratio",
-       "effect": 0.001
+       "effect": 0.0015
       }
      ],
-     "baseline": 0.0068,
+     "baseline": 0.0066,
      "spark": [
-      0.0216,
       0.0204,
       0.0125,
       0.0103,
@@ -1964,41 +1963,41 @@
       0.0121,
       0.0084,
       0.0089,
-      0.0094
+      0.0094,
+      0.0093
      ]
     },
     {
      "ticker": "JPM",
-     "as_of": "2026-12-24",
-     "close": 311.5,
-     "day_return": 0.00812,
-     "allocation": 0.131,
-     "previous": 0.1174,
+     "as_of": "2026-12-28",
+     "close": 311.42,
+     "day_return": -0.00026,
+     "allocation": 0.2019,
+     "previous": 0.131,
      "drivers": [
       {
-       "input": "day_cos",
-       "effect": -0.0172
-      },
-      {
-       "input": "volatility",
-       "effect": 0.0143
+       "input": "volume_ratio",
+       "effect": 0.0605
       },
       {
        "input": "vix_norm",
-       "effect": 0.014
+       "effect": 0.0203
+      },
+      {
+       "input": "day_cos",
+       "effect": -0.0162
+      },
+      {
+       "input": "volatility",
+       "effect": 0.0149
       },
       {
        "input": "day_sin",
-       "effect": -0.0133
-      },
-      {
-       "input": "volume_ratio",
-       "effect": 0.0122
+       "effect": 0.0148
       }
      ],
-     "baseline": 0.1263,
+     "baseline": 0.1197,
      "spark": [
-      0.1127,
       0.1246,
       0.1432,
       0.171,
@@ -2027,7 +2026,8 @@
       0.1591,
       0.1642,
       0.1174,
-      0.131
+      0.131,
+      0.2019
      ]
     }
    ]
