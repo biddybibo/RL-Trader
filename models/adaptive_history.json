@@ -10,5 +10,11 @@
   "val_sharpe": 0.7114,
   "lifetime_steps": 325000,
   "train_end": "2025-12-02"
+ },
+ {
+  "date": "2027-01-01",
+  "val_sharpe": 0.6241,
+  "lifetime_steps": 375000,
+  "train_end": "2026-01-01"
  }
 ]
